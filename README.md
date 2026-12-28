@@ -115,9 +115,29 @@ const nicolas = {
     <th>Stack</th>
   </tr>
   <tr>
+    <td><a href="https://www.vitrariumtcg.com.br">VitrariumTCG</a></td>
+    <td>Plataforma para organizar, mostrar e trocar coleções de cartas. No ar</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nextjs,ts,supabase" height="22"></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nickycodognotto/octtum">Octtum</a></td>
+    <td>App desktop open source que orquestra vários agentes de IA em paralelo</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ts,react,electron" height="22"></td>
+  </tr>
+  <tr>
+    <td>PokerLab<br><sub>em desenvolvimento</sub></td>
+    <td>Simulador e laboratório de treino de Texas Hold'em para torneios</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=clojure,react,supabase" height="22"></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nickycodognotto/harness-map">harness-map</a></td>
+    <td>Skill open source que desenha o mapa interativo do harness de IA de um projeto</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=py,html" height="22"></td>
+  </tr>
+  <tr>
     <td><a href="https://www.nicolascodognotto.com.br/">Portfólio</a></td>
-    <td>Meu site pessoal</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nextjs,react" height="22"></td>
+    <td>Meu site pessoal, em português e inglês</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=astro,ts,css" height="22"></td>
   </tr>
 </table>
 </div>
